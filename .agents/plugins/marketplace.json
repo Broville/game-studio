@@ -1,0 +1,174 @@
+{
+  "name": "broville-game-studio",
+  "interface": {
+    "displayName": "Broville Game Studio"
+  },
+  "plugins": [
+    {
+      "name": "broville-game-studio",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Software Development"
+    },
+    {
+      "name": "broville-creative",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/creative",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creative"
+    },
+    {
+      "name": "broville-data",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/data",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data"
+    },
+    {
+      "name": "broville-data-science",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/data-science",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data Science"
+    },
+    {
+      "name": "broville-devops",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/devops",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "DevOps"
+    },
+    {
+      "name": "broville-finance",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/finance",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    },
+    {
+      "name": "broville-health",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/health",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Health"
+    },
+    {
+      "name": "broville-mlops",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/mlops",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "ML Ops"
+    },
+    {
+      "name": "broville-monitoring",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/monitoring",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Monitoring"
+    },
+    {
+      "name": "broville-productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/productivity",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "broville-research",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/research",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    },
+    {
+      "name": "broville-software-dev",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Broville/skills.git",
+        "path": "./skills/software-dev",
+        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Software Development"
+    }
+  ]
+}

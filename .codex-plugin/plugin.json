@@ -1,0 +1,17 @@
+{
+  "name": "broville-game-studio",
+  "version": "0.1.0",
+  "description": "A lean indie game production handbook, asset intake workflow, and repeatable milestone and release verification templates.",
+  "author": {"name": "Broville", "url": "https://github.com/Broville"},
+  "repository": "https://github.com/Broville/game-studio",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Broville Game Studio",
+    "shortDescription": "Build and verify games",
+    "longDescription": "Plan a single playable milestone, preserve game design canon, select and verify licensed assets, test controls and core loops, and capture release evidence. Guidance only; no engine installation, account connection, or deployment automation.",
+    "developerName": "Broville",
+    "category": "Software Development",
+    "capabilities": []
+  },
+  "keywords": ["game-development", "studio", "playtesting", "assets", "indie"]
+}
