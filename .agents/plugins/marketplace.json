@@ -22,7 +22,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/creative",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -36,7 +36,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/data",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -50,7 +50,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/data-science",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -64,7 +64,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/devops",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -78,7 +78,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/finance",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -92,7 +92,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/health",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -106,7 +106,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/mlops",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -120,7 +120,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/monitoring",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -134,7 +134,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/productivity",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -148,7 +148,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/research",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -162,7 +162,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Broville/skills.git",
         "path": "./skills/software-dev",
-        "sha": "52e37130f6622d06d4f25878c78beee31eb3ae38"
+        "sha": "68cd1caeba3cdd9c51edd30992db6b52fc69887e"
       },
       "policy": {
         "installation": "AVAILABLE",
